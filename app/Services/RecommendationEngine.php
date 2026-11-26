@@ -11,7 +11,6 @@ use App\Support\Geo;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
-
 class RecommendationEngine
 {
     /**
