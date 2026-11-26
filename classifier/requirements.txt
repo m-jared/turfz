@@ -1,0 +1,9 @@
+# Intent classifier for the Turfz chatbot (Table 5.2: Python 3.11, FastAPI 0.11x, Transformers 4.4x)
+fastapi>=0.110,<0.120
+uvicorn[standard]>=0.29
+pydantic>=2.6
+transformers>=4.40,<4.50
+torch>=2.2
+scikit-learn>=1.4
+numpy>=1.26
+accelerate>=0.29

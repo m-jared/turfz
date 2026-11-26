@@ -1,0 +1,38 @@
+text,intent,group
+"I won't make it tonight, cancel please",cancel_booking,g41
+I can't come today please cancel,cancel_booking,g41
+sitaweza kuja leo,cancel_booking,g41
+"The owner cancelled my booking, what now?",cancel_booking,g47
+my booking was cancelled by the turf,cancel_booking,g47
+Check availability for Sunday afternoon,check_availability,g8
+show me availability on sunday afternoon,check_availability,g8
+When is the next free slot at Madaraka Turf?,check_availability,g9
+next available time at madaraka,check_availability,g9
+"Niko na boys kumi, kuna pitch free saa tatu usiku?",check_availability,g14
+tuko kumi kuna pitch saa tatu,check_availability,g14
+What's the cheapest turf near me?,get_price,g19
+cheapest pitch nearby,get_price,g19
+which turf is cheapest,get_price,g19
+What does a booking at Kilimani cost?,get_price,g26
+kilimani turf club price,get_price,g26
+Thanks!,greeting,g72
+thank you,greeting,g72
+asante,greeting,g72
+How do I reserve Westlands for Saturday?,how_to_book,g34
+book westlands saturday how,how_to_book,g34
+nabook aje?,how_to_book,g30
+naweza book aje,how_to_book,g30
+jinsi ya ku book turf,how_to_book,g30
+Is there parking at Karen Green Field?,location,g64
+where do I park at karen,location,g64
+Which turfs are near me?,location,g60
+turfs close to me,location,g60
+nearest turf,location,g60
+Is Madaraka open on Sundays?,opening_hours,g54
+sunday hours for madaraka,opening_hours,g54
+Mpaka saa ngapi mko open?,opening_hours,g57
+mko open mpaka saa ngapi,opening_hours,g57
+My phone is broken,out_of_scope,g84
+how do I reset my phone,out_of_scope,g84
+I want a job at Turfz,out_of_scope,g80
+are you hiring,out_of_scope,g80

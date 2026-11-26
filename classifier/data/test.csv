@@ -1,0 +1,39 @@
+text,intent,group
+Change my booking to another day,cancel_booking,g46
+move my booking to tomorrow,cancel_booking,g46
+What is the cancellation policy?,cancel_booking,g42
+cancellation rules,cancel_booking,g42
+how late can I cancel,cancel_booking,g42
+Are there any slots tomorrow evening?,check_availability,g3
+any free slots tomorrow evening,check_availability,g3
+do you have slots kesho jioni,check_availability,g3
+kuna nafasi leo usiku?,check_availability,g6
+iko nafasi leo jioni,check_availability,g6
+kuna slot leo saa mbili usiku,check_availability,g6
+How much for two hours at Kasarani?,get_price,g21
+price for 2 hours kasarani,get_price,g21
+Is there a discount for groups?,get_price,g27
+group discount price,get_price,g27
+"Hi, can you help me?",greeting,g71
+hello I need help,greeting,g71
+"hey, are you there?",greeting,g71
+Do I need an account to book?,how_to_book,g33
+must I sign up to book,how_to_book,g33
+Will I get a confirmation after booking?,how_to_book,g37
+do I receive a booking reference,how_to_book,g37
+Is there a turf in South B?,location,g62
+turfs in south b,location,g62
+any pitch around south b,location,g62
+Turfs around Thika Road?,location,g66
+pitches along thika road,location,g66
+What time does Kasarani Football Hub open?,opening_hours,g49
+when does kasarani open,opening_hours,g49
+kasarani opening time,opening_hours,g49
+Are turfs open early in the morning?,opening_hours,g53
+can I play at 6am,opening_hours,g53
+early morning hours,opening_hours,g53
+Can I pay with M-Pesa?,out_of_scope,g74
+do you accept mpesa,out_of_scope,g74
+how do I pay online,out_of_scope,g74
+What is your name?,out_of_scope,g81
+are you a robot,out_of_scope,g81

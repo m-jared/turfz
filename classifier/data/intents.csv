@@ -1,0 +1,213 @@
+text,intent,group
+Is Westlands Sports Arena free tonight?,check_availability,g1
+Is Westlands arena available tonight,check_availability,g1
+any space at westlands tonight?,check_availability,g1
+Which turfs are free at 8pm?,check_availability,g2
+what turfs are available at 8 pm,check_availability,g2
+which pitches are open at 20:00,check_availability,g2
+Are there any slots tomorrow evening?,check_availability,g3
+any free slots tomorrow evening,check_availability,g3
+do you have slots kesho jioni,check_availability,g3
+Can I play at Kasarani on Saturday at 10am?,check_availability,g4
+is kasarani open for booking saturday 10am,check_availability,g4
+Is there a free pitch near Kilimani right now?,check_availability,g5
+any turf free near kilimani now,check_availability,g5
+kuna nafasi leo usiku?,check_availability,g6
+iko nafasi leo jioni,check_availability,g6
+kuna slot leo saa mbili usiku,check_availability,g6
+Iko turf free kesho?,check_availability,g7
+turf ziko free kesho?,check_availability,g7
+kuna turf iko wazi kesho,check_availability,g7
+Check availability for Sunday afternoon,check_availability,g8
+show me availability on sunday afternoon,check_availability,g8
+When is the next free slot at Madaraka Turf?,check_availability,g9
+next available time at madaraka,check_availability,g9
+Is 6pm taken at Roysambu?,check_availability,g10
+has someone booked roysambu at 6pm,check_availability,g10
+is roysambu 18:00 still open,check_availability,g10
+Do you have space for a game this weekend?,check_availability,g11
+any slots this weekend,check_availability,g11
+weekend availability please,check_availability,g11
+Which turfs are open on Friday night?,check_availability,g12
+turfs available friday night,check_availability,g12
+Is the 7 o'clock slot available?,check_availability,g13
+is 7pm free,check_availability,g13
+"Niko na boys kumi, kuna pitch free saa tatu usiku?",check_availability,g14
+tuko kumi kuna pitch saa tatu,check_availability,g14
+Show me free slots on 12/12,check_availability,g15
+free slots on 12th december,check_availability,g15
+How much does a turf cost per hour?,get_price,g16
+what is the hourly price of a turf,get_price,g16
+how much per hour,get_price,g16
+How much is Westlands Sports Arena?,get_price,g17
+price for westlands arena,get_price,g17
+westlands arena cost,get_price,g17
+bei ni ngapi?,get_price,g18
+bei ya turf ni ngapi,get_price,g18
+ni pesa ngapi kwa saa,get_price,g18
+What's the cheapest turf near me?,get_price,g19
+cheapest pitch nearby,get_price,g19
+which turf is cheapest,get_price,g19
+Is it expensive to book Karen Green Field?,get_price,g20
+how expensive is karen green field,get_price,g20
+How much for two hours at Kasarani?,get_price,g21
+price for 2 hours kasarani,get_price,g21
+Do prices change in the evening?,get_price,g22
+are evening slots more expensive,get_price,g22
+is night price different,get_price,g22
+What are your rates?,get_price,g23
+rates please,get_price,g23
+pricing,get_price,g23
+Turf ya bei poa iko wapi?,get_price,g24
+nataka turf ya bei rahisi,get_price,g24
+How many bob for one hour at Roysambu?,get_price,g25
+roysambu ni bob ngapi,get_price,g25
+What does a booking at Kilimani cost?,get_price,g26
+kilimani turf club price,get_price,g26
+Is there a discount for groups?,get_price,g27
+group discount price,get_price,g27
+How do I book a slot?,how_to_book,g28
+how can I book a turf,how_to_book,g28
+how to make a booking,how_to_book,g28
+What are the steps to reserve a pitch?,how_to_book,g29
+steps for reserving a pitch,how_to_book,g29
+booking steps,how_to_book,g29
+nabook aje?,how_to_book,g30
+naweza book aje,how_to_book,g30
+jinsi ya ku book turf,how_to_book,g30
+Can I book for my team?,how_to_book,g31
+how do I book for my whole team,how_to_book,g31
+I want to book a turf,how_to_book,g32
+I'd like to reserve a turf,how_to_book,g32
+help me book,how_to_book,g32
+Do I need an account to book?,how_to_book,g33
+must I sign up to book,how_to_book,g33
+How do I reserve Westlands for Saturday?,how_to_book,g34
+book westlands saturday how,how_to_book,g34
+Where is the book button?,how_to_book,g35
+how do I confirm my booking,how_to_book,g35
+Can I book more than one hour?,how_to_book,g36
+how to book two slots,how_to_book,g36
+Will I get a confirmation after booking?,how_to_book,g37
+do I receive a booking reference,how_to_book,g37
+Nataka ku reserve pitch,how_to_book,g38
+nisaidie ku book,how_to_book,g38
+How do I cancel my booking?,cancel_booking,g39
+how can I cancel a booking,cancel_booking,g39
+cancel my reservation,cancel_booking,g39
+Can I get a refund if I cancel?,cancel_booking,g40
+refund after cancelling,cancel_booking,g40
+do I get my money back,cancel_booking,g40
+"I won't make it tonight, cancel please",cancel_booking,g41
+I can't come today please cancel,cancel_booking,g41
+sitaweza kuja leo,cancel_booking,g41
+What is the cancellation policy?,cancel_booking,g42
+cancellation rules,cancel_booking,g42
+how late can I cancel,cancel_booking,g42
+nataka kughairi booking,cancel_booking,g43
+ghairi booking yangu,cancel_booking,g43
+futa booking yangu,cancel_booking,g43
+Remove my booking for Saturday,cancel_booking,g44
+delete my saturday booking,cancel_booking,g44
+Can I cancel 1 hour before?,cancel_booking,g45
+is it too late to cancel one hour before,cancel_booking,g45
+Change my booking to another day,cancel_booking,g46
+move my booking to tomorrow,cancel_booking,g46
+"The owner cancelled my booking, what now?",cancel_booking,g47
+my booking was cancelled by the turf,cancel_booking,g47
+"I booked the wrong time, can I undo it?",cancel_booking,g48
+undo my booking,cancel_booking,g48
+What time does Kasarani Football Hub open?,opening_hours,g49
+when does kasarani open,opening_hours,g49
+kasarani opening time,opening_hours,g49
+What are the opening hours?,opening_hours,g50
+opening hours please,opening_hours,g50
+what are your hours,opening_hours,g50
+Does Westlands close at 11pm?,opening_hours,g51
+what time does westlands close,opening_hours,g51
+westlands closing time,opening_hours,g51
+inafunguliwa saa ngapi?,opening_hours,g52
+mnafungua saa ngapi,opening_hours,g52
+mnafunga saa ngapi,opening_hours,g52
+Are turfs open early in the morning?,opening_hours,g53
+can I play at 6am,opening_hours,g53
+early morning hours,opening_hours,g53
+Is Madaraka open on Sundays?,opening_hours,g54
+sunday hours for madaraka,opening_hours,g54
+How late can we play?,opening_hours,g55
+latest time to play,opening_hours,g55
+what is the last slot of the day,opening_hours,g55
+Does it have floodlights for night games?,opening_hours,g56
+are there lights at night,opening_hours,g56
+Mpaka saa ngapi mko open?,opening_hours,g57
+mko open mpaka saa ngapi,opening_hours,g57
+Where is Westlands Sports Arena?,location,g58
+where is westlands arena located,location,g58
+westlands arena address,location,g58
+How do I get to Kasarani Football Hub?,location,g59
+directions to kasarani football hub,location,g59
+how to get to kasarani,location,g59
+Which turfs are near me?,location,g60
+turfs close to me,location,g60
+nearest turf,location,g60
+iko wapi?,location,g61
+turf iko wapi,location,g61
+hiyo pitch iko wapi,location,g61
+Is there a turf in South B?,location,g62
+turfs in south b,location,g62
+any pitch around south b,location,g62
+Send me the map location,location,g63
+map link please,location,g63
+google maps location,location,g63
+Is there parking at Karen Green Field?,location,g64
+where do I park at karen,location,g64
+Which area is Roysambu Turf Park in?,location,g65
+roysambu turf park area,location,g65
+Turfs around Thika Road?,location,g66
+pitches along thika road,location,g66
+Hello,greeting,g67
+Hi,greeting,g67
+Hey there,greeting,g67
+Good morning,greeting,g68
+Good evening,greeting,g68
+good afternoon,greeting,g68
+Habari,greeting,g69
+habari yako,greeting,g69
+habari gani,greeting,g69
+Niaje,greeting,g70
+sasa,greeting,g70
+mambo,greeting,g70
+"Hi, can you help me?",greeting,g71
+hello I need help,greeting,g71
+"hey, are you there?",greeting,g71
+Thanks!,greeting,g72
+thank you,greeting,g72
+asante,greeting,g72
+Vipi,greeting,g73
+Poa,greeting,g73
+Can I pay with M-Pesa?,out_of_scope,g74
+do you accept mpesa,out_of_scope,g74
+how do I pay online,out_of_scope,g74
+Tell me a joke,out_of_scope,g75
+say something funny,out_of_scope,g75
+Who won the Premier League?,out_of_scope,g76
+arsenal score today,out_of_scope,g76
+who will win the world cup,out_of_scope,g76
+What's the weather tomorrow?,out_of_scope,g77
+will it rain today,out_of_scope,g77
+Do you sell football boots?,out_of_scope,g78
+where can I buy a ball,out_of_scope,g78
+do you rent jerseys,out_of_scope,g78
+Can I book a basketball court?,out_of_scope,g79
+do you have swimming pools,out_of_scope,g79
+tennis court booking,out_of_scope,g79
+I want a job at Turfz,out_of_scope,g80
+are you hiring,out_of_scope,g80
+What is your name?,out_of_scope,g81
+are you a robot,out_of_scope,g81
+Nisaidie na homework,out_of_scope,g82
+help me with maths,out_of_scope,g82
+Can you recommend a coach?,out_of_scope,g83
+I need a football coach,out_of_scope,g83
+My phone is broken,out_of_scope,g84
+how do I reset my phone,out_of_scope,g84
